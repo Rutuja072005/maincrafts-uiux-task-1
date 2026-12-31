@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Personal Finance &amp; Expense Tracking Mobile App</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="phone">
+  <section id="splash" class="dark">
+    <div class="middle"><div class="logo">₹</div><h1>Smart Personal Finance &amp; Expense Tracking</h1><p>See where your money goes and what is left this month.</p></div>
+    <a class="btn" href="#login">Get started</a>
+  </section>
+
+  <section id="login">
+    <h2>Login or sign up</h2><p>Demo only. Do not enter a real password.</p>
+    <form id="loginForm">
+      <label>Email<input id="email" type="email" required placeholder="you@example.com"></label>
+      <label>Password<input type="password" required minlength="6" placeholder="At least 6 characters"></label>
+      <button class="btn">Continue</button>
+    </form>
+  </section>
+
+  <section id="dashboard">
+    <h2>This month</h2>
+    <div class="card hero"><small>Total expenses</small><strong class="total"></strong><span class="left"></span><div class="track"><i class="used"></i></div></div>
+    <h3>Top categories</h3><div id="top"></div>
+    <h3>Recent expenses</h3><div id="recent"></div>
+    <a class="btn fab" href="#add">+ Add Expense</a>
+  </section>
+
+  <section id="add">
+    <h2>Add expense</h2>
+    <form id="expenseForm">
+      <input id="amount" type="number" min="1" step="0.01" required placeholder="₹0" aria-label="Amount">
+      <div id="categories" role="group" aria-label="Category"></div>
+      <label>Date<input id="date" type="date" required></label>
+      <label>Note (optional)<input id="note" maxlength="40"></label>
+      <button class="btn">Save expense</button>
+    </form>
+  </section>
+
+  <section id="analytics">
+    <h2>Monthly analytics</h2>
+    <div class="card"><small>Monthly spending</small><strong class="total"></strong><span class="left"></span><div class="track"><i class="used"></i></div><small id="percent"></small></div>
+    <div class="card"><h3>By category</h3><div id="bars"></div></div>
+  </section>
+
+  <section id="profile">
+    <h2>Profile and settings</h2>
+    <div class="card"><b>Demo User</b><span id="userEmail">demo@example.com</span></div>
+    <label>Monthly budget (₹)<input id="budget" type="number" min="1" value="20000"></label>
+    <label class="card row">Notifications<input type="checkbox" checked></label>
+    <label class="card row">Dark theme<input id="theme" type="checkbox"></label>
+    <a class="btn outline" href="#splash">Log out</a>
+  </section>
+
+  <nav><a href="#dashboard">Home</a><a href="#analytics">Analytics</a><a href="#profile">Profile</a></nav>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
